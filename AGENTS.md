@@ -88,6 +88,9 @@ The container is self-contained; no host toolchain installation is needed.
 - GTK 4 and libadwaita development files, `flatpak`, and a virtual display (`xvfb`) to run and
   look at the GNOME app
 - Node.js 26 (from the base image)
+- Docker, with a daemon of its own (Docker in Docker): the server's tests run real containers
+  there, never on the host's daemon
+- The reference devcontainer CLI (`devcontainer`)
 - `gh` CLI
 - `git-absorb`
 - `auto-header`: license headers (AGPL-3.0-or-later) for new source files
