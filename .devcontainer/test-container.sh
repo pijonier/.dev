@@ -68,6 +68,17 @@ fi
 check_cmd flatpak "flatpak"
 check_cmd xvfb-run "xvfb-run"
 
+# ── Docker ───────────────────────────────────────────────────────────────────────
+echo ""
+echo "── Docker (the dev container's own daemon) ──"
+
+if out=$(docker version --format '{{.Server.Version}}' 2>&1); then
+  ok "docker daemon — $out"
+else
+  fail "docker daemon — not reachable ($out)"
+fi
+check_version devcontainer "--version" "devcontainer CLI"
+
 # ── Critical environment variables ────────────────────────────────────────────
 echo ""
 echo "── Environment ──"

@@ -30,6 +30,11 @@
     // Each repo pins its exact toolchain in rust-toolchain.toml; rustup installs it on the first
     // cargo call.
     "ghcr.io/devcontainers/features/rust:1": {},
+    // A Docker daemon of its own, so that the server's tests start and stop real containers
+    // without touching the ones of the machine the dev container runs on.
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {},
+    // The reference devcontainer CLI, which the server runs to build and start dev containers.
+    "ghcr.io/devcontainers-extra/features/devcontainers-cli:1": {},
     "ghcr.io/helpers4/devcontainer/claude-dev:1": {
       "remoteControl": true,
       "remoteControlAutoTrust": true,
