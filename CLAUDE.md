@@ -1,4 +1,4 @@
-# Claude Code — Pigeonnier workspace
+# Claude Code — Pijonier workspace
 
 @AGENTS.md
 

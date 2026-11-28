@@ -1,5 +1,5 @@
 {
-  "name": "Pigeonnier",
+  "name": "Pijonier",
   // Stable machine name: Remote Control names the environment "<hostname>:<folder>", and the
   // default hostname is the container id, which changes on every rebuild.
   "runArgs": ["--hostname=pijonier"],
@@ -24,7 +24,7 @@
     "ghcr.io/helpers4/devcontainer/essential-dev:1": {},
     "ghcr.io/helpers4/devcontainer/github-dev:1": {},
     "ghcr.io/helpers4/devcontainer/auto-header:1": {
-      "projectName": "Pigeonnier",
+      "projectName": "Pijonier",
       "license": "AGPL-3.0-or-later"
     },
     // Each repo pins its exact toolchain in rust-toolchain.toml; rustup installs it on the first

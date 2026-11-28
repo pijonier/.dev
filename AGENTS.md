@@ -1,9 +1,9 @@
-# AGENTS.md — Pigeonnier `.dev`
+# AGENTS.md — Pijonier `.dev`
 
 This repository is the **shared workspace** for the pijonier organization. Every pijonier
 repository inherits these rules; per-repo `AGENTS.md` files only add project-specific details.
 
-**Pigeonnier** runs your dev containers and coding agents from anywhere: one server on your host,
+**Pijonier** runs your dev containers and coding agents from anywhere: one server on your host,
 a native app on every device. The command-line client is `pij`.
 
 ## Public and generic
