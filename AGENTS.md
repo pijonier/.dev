@@ -1,4 +1,4 @@
-# AGENTS.md — Pijonier `.dev`
+# AGENTS.md — Pijonier `nid`
 
 This repository is the **shared workspace** for the pijonier organization. Every pijonier
 repository inherits these rules; per-repo `AGENTS.md` files only add project-specific details.
@@ -50,7 +50,7 @@ This repository contains **no product runtime code** — it is configuration and
 ### Project structure
 
 ```
-.dev/
+nid/
 ├── .devcontainer/
 │   ├── devcontainer.json       # Cross-repo dev environment (org-workspace clones siblings)
 │   └── test-container.sh       # Environment self-check
@@ -68,14 +68,14 @@ This repository contains **no product runtime code** — it is configuration and
 ## Workspace structure
 
 All repositories are cloned as siblings under `/workspaces/` by the `org-workspace` devcontainer
-feature (`.devcontainer/devcontainer.json`) — only `.dev` itself is bind-mounted from the host.
+feature (`.devcontainer/devcontainer.json`) — only `nid` itself is bind-mounted from the host.
 This is what makes the devcontainer work identically on a local checkout and on GitHub Codespaces,
 which only ever checks out the one repo you launch the codespace from.
 `pijonier.code-workspace` is kept up to date by the same feature.
 
 | Path | Repo | Purpose |
 | --- | --- | --- |
-| `/workspaces/.dev` | `pijonier/.dev` | Orchestration workspace + devcontainer + canonical agent rules |
+| `/workspaces/nid` | `pijonier/nid` | Orchestration workspace + devcontainer + canonical agent rules |
 | `/workspaces/.github` | `pijonier/.github` | Org profile and org-wide GitHub defaults |
 
 Product repositories appear next to them as they are created.
@@ -123,7 +123,7 @@ early. Elsewhere (Codespaces, a contributor's machine), ask the user to write th
 - Treat this repository as configuration/documentation only — no product runtime code, packages,
   or build outputs.
 - Do not duplicate per-repo agent rules — they live in each repo's own `AGENTS.md`.
-- Add future repositories as siblings of `.dev/`, not nested inside it. Nothing to update by hand:
+- Add future repositories as siblings of `nid/`, not nested inside it. Nothing to update by hand:
   `org-workspace` discovers the org repos and keeps `pijonier.code-workspace` up to date (tune
   its options in `.devcontainer/devcontainer.json`).
 - Do not implement the product plan here unless the task is explicitly about shared tooling.

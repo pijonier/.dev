@@ -88,7 +88,7 @@ else
   fail "/workspaces — not writable by $(whoami) (sibling clones will fail with 'Permission denied')"
 fi
 
-for repo in .dev .github; do
+for repo in nid .github; do
   if [ -d "/workspaces/$repo" ]; then
     ok "/workspaces/$repo"
   else

@@ -4,8 +4,8 @@
   // default hostname is the container id, which changes on every rebuild.
   "runArgs": ["--hostname=pijonier"],
   "image": "mcr.microsoft.com/devcontainers/typescript-node:26",
-  "workspaceFolder": "/workspaces/.dev",
-  "workspaceMount": "source=${localWorkspaceFolder},target=/workspaces/.dev,type=bind,consistency=cached",
+  "workspaceFolder": "/workspaces/nid",
+  "workspaceMount": "source=${localWorkspaceFolder},target=/workspaces/nid,type=bind,consistency=cached",
   // GTK and libadwaita to build the GNOME app, flatpak to pack it, and a virtual display to look
   // at it.
   "postCreateCommand": "sudo apt-get update && sudo apt-get install -y --no-install-recommends libadwaita-1-dev libgtk-4-dev flatpak xvfb xdotool imagemagick gnome-keyring",
