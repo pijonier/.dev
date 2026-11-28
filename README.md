@@ -1,7 +1,7 @@
-# Pigeonnier — `.dev`
+# Pijonier — `.dev`
 
 Dev workspace orchestrator for the [pijonier](https://github.com/pijonier) organization.
-**Pigeonnier** runs your dev containers and coding agents from anywhere: one server on your host,
+**Pijonier** runs your dev containers and coding agents from anywhere: one server on your host,
 a native app on every device.
 
 ## What's in here

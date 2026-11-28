@@ -32,7 +32,7 @@ check_version() {
 
 echo ""
 echo "═══════════════════════════════════════════════════"
-echo "  Pigeonnier devcontainer — environment test"
+echo "  Pijonier devcontainer — environment test"
 echo "═══════════════════════════════════════════════════"
 
 # ── GitHub / git ───────────────────────────────────────────────────────────────
