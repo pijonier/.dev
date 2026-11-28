@@ -12,19 +12,19 @@ feature (not host bind-mounted — that's what makes the devcontainer work on Gi
 well as local Docker Desktop/WSL2), and open together in `pijonier.code-workspace`. The clones
 live in a named Docker volume, so a plain "Rebuild Container" keeps uncommitted/unpushed work; only
 a full teardown (`docker volume rm`, deleted Codespace) resets them to a fresh clone of
-`origin/main`. `.dev` itself is the one repo that's genuinely host bind-mounted, so it's unaffected
+`origin/main`. `nid` itself is the one repo that's genuinely host bind-mounted, so it's unaffected
 either way. **This is a safety net, not a substitute for pushing** — commit and push before
 anything that could destroy the underlying Docker volumes.
 
 | Path | Repo | Role |
 | ---- | ---- | ---- |
-| `/workspaces/.dev` | `.dev` | Orchestration workspace + devcontainer + canonical agent rules |
+| `/workspaces/nid` | `nid` | Orchestration workspace + devcontainer + canonical agent rules |
 | `/workspaces/.github` | `.github` | Org profile and org-wide GitHub defaults |
 
 ## Common gotchas
 
 **Commit scopes**: always read `scopes.json` at the active repo root before choosing a scope.
-Never invent a scope that isn't listed. Full type→emoji mapping: `/workspaces/.dev/commit-convention.json`.
+Never invent a scope that isn't listed. Full type→emoji mapping: `/workspaces/nid/commit-convention.json`.
 Use `/commit` (Claude Code slash command) to auto-generate a message from staged changes.
 
 **Git workflow**: branch, commit by subject (Conventional Commits), push only once it looks safe

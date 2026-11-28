@@ -1,4 +1,4 @@
-# Pijonier — `.dev`
+# Pijonier — `nid`
 
 Dev workspace orchestrator for the [pijonier](https://github.com/pijonier) organization.
 **Pijonier** runs your dev containers and coding agents from anywhere: one server on your host,
@@ -16,18 +16,18 @@ a native app on every device.
 
 ## Quick start — GitHub Codespaces
 
-Open a Codespace on `pijonier/.dev` directly from GitHub. The `org-workspace` feature clones the
+Open a Codespace on `pijonier/nid` directly from GitHub. The `org-workspace` feature clones the
 org's repos (see `.devcontainer/devcontainer.json`) into `/workspaces/<repo>` automatically.
 
 ## Quick start — local
 
 ```bash
 mkdir pijonier && cd pijonier
-gh repo clone pijonier/.dev
-code .dev/pijonier.code-workspace
+gh repo clone pijonier/nid
+code nid/pijonier.code-workspace
 ```
 
-Reopen `.dev` in the devcontainer — sibling repos are cloned automatically by the
+Reopen `nid` in the devcontainer — sibling repos are cloned automatically by the
 `org-workspace` feature.
 
 ## Secrets
